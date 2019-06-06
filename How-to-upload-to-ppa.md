@@ -9,12 +9,13 @@
 
 ## Ubuntu 18.04(bionic)
 
+1. switch to `debian` branch.
 1. edit `debian/changelog`, change version from `0.2.1-1~jdcloud1` to `0.2.1-1~jdcloud1~bionic1`, change release from `unstable` to `bionic`.
-2. run `debuild -S -e"Zhang San <zhangsan@jd.com>"`, replace "Zhang San" with your name, replace "
+1. run `debuild -S -e"Zhang San <zhangsan@jd.com>"`, replace "Zhang San" with your name, replace "
 zhangsan@jd.com" with your email.
-3. go to the parent directory.
-4. run `dput ppa:jdcloud/sdk jdcloud-sdk-cpp-signer_0.2.1-1~jdcloud1~bionic1_source.changes`
-5. wait and check whether it's successful from https://launchpad.net/~jdcloud/+archive/ubuntu/sdk
+1. go to the parent directory.
+1. run `dput ppa:jdcloud/sdk jdcloud-sdk-cpp-signer_0.2.1-1~jdcloud1~bionic1_source.changes`
+1. wait and check whether it's successful from https://launchpad.net/~jdcloud/+archive/ubuntu/sdk
 
 ## Other releases
 
