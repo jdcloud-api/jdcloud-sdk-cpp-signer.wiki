@@ -23,7 +23,7 @@ docker# dpkg-checkbuilddeps
 dpkg-checkbuilddeps: error: Unmet build dependencies: cmake pkg-config libssl-dev uuid-dev
 docker# apt install cmake pkg-config libssl-dev uuid-dev
 docker# git clean -fxd # clear env
-docker# debuild/rules get-orig-source # download source
+docker# debian/rules get-orig-source # download source
 docker# debuild
 docker# apt install alien
 docker# cd ..
@@ -42,7 +42,7 @@ docker# dpkg-checkbuilddeps
 dpkg-checkbuilddeps: error: Unmet build dependencies: cmake pkg-config libssl-dev uuid-dev
 docker# apt install cmake pkg-config libssl-dev uuid-dev
 docker# git clean -fxd # clear env
-docker# debuild/rules get-orig-source # download source
+docker# debian/rules get-orig-source # download source
 docker# debuild
 docker# apt install alien
 docker# cd ..
